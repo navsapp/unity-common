@@ -1,0 +1,130 @@
+# =========================
+
+# Default behavior
+
+# =========================
+
+* text=auto
+
+# =========================
+
+# C# / Script files
+
+# =========================
+
+*.cs text eol=lf diff=csharp
+*.shader text eol=lf
+*.cginc text eol=lf
+*.hlsl text eol=lf
+
+# =========================
+
+# Unity YAML (중요)
+
+# =========================
+
+*.unity text eol=lf merge=unityyamlmerge diff
+*.prefab text eol=lf merge=unityyamlmerge diff
+*.asset text eol=lf merge=unityyamlmerge diff
+*.meta text eol=lf merge=unityyamlmerge diff
+
+# =========================
+
+# JSON / UPM
+
+# =========================
+
+*.json text eol=lf
+*.asmdef text eol=lf
+*.asmref text eol=lf
+
+# =========================
+
+# Text formats
+
+# =========================
+
+*.txt text eol=lf
+*.md text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+
+# =========================
+
+# Images (binary)
+
+# =========================
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.exr binary
+
+# =========================
+
+# Audio (binary)
+
+# =========================
+
+*.wav binary
+*.mp3 binary
+*.ogg binary
+
+# =========================
+
+# Video (binary)
+
+# =========================
+
+*.mp4 binary
+*.mov binary
+
+# =========================
+
+# Fonts (binary)
+
+# =========================
+
+*.ttf binary
+*.otf binary
+
+# =========================
+
+# Archives (binary)
+
+# =========================
+
+*.zip binary
+*.gz binary
+*.7z binary
+
+# =========================
+
+# Executables (binary)
+
+# =========================
+
+*.dll binary
+*.exe binary
+*.so binary
+*.dylib binary
+
+# =========================
+
+# Unity Addressables / Bundles
+
+# =========================
+
+*.bundle binary
+
+# =========================
+
+# Line endings (Windows 대응)
+
+# =========================
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
